@@ -1,7 +1,7 @@
 {
   "name": "@pittica/google-business-intelligence-backup",
   "private": false,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Backup for business intelligence for Google Cloud.",
   "main": "dist/index.js",
   "scripts": {
@@ -28,13 +28,13 @@
     "node": ">=24.11.0"
   },
   "dependencies": {
-    "@pittica/google-business-intelligence-configuration": "^1.0.7",
-    "@pittica/google-business-intelligence-helpers": "^1.17.4"
+    "@pittica/google-business-intelligence-configuration": "^1.0.8",
+    "@pittica/google-business-intelligence-helpers": "^1.17.5"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.0",
+    "@babel/cli": "^8.1.8",
     "mkdirp": "^3.0.1",
-    "prettier": "^3.10.1",
-    "rimraf": "^6.1.4"
+    "prettier": "^3.10.2",
+    "rimraf": "^6.1.6"
   }
 }
